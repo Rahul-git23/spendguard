@@ -6,7 +6,7 @@ name: Publish SpendGuard to PyPI
 # PyPI Trusted Publishing setup (one-time, on pypi.org):
 #   1. pypi.org -> Account -> Publishing -> "Add pending publisher"
 #   2. Fill in:
-#        GitHub owner:            rahulvichare
+#        GitHub owner:            Rahul-git23
 #        Repository name:         spendguard
 #        Workflow filename:       publish-spendguard.yml
 #        Environment name:        pypi
