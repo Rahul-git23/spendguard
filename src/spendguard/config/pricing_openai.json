@@ -1,0 +1,7 @@
+{
+  "_note": "Pricing last verified 2026-06-25 against openai.com/api/pricing. Update _version_date and rates when OpenAI publishes a price change.",
+  "_version_date": "2026-06-25",
+  "gpt-4o-mini": {"input_per_million": 0.15, "output_per_million": 0.60},
+  "gpt-4o": {"input_per_million": 2.50, "output_per_million": 10.00},
+  "gpt-4.1-mini": {"input_per_million": 0.40, "output_per_million": 1.60}
+}
