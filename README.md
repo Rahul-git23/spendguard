@@ -109,6 +109,10 @@ Each `SpendGuard` instance is scoped to a `workspace` string. When you run multi
 
 Persistence and streaming support are planned for v1.0.
 
+## Feedback
+
+Found a bug or have a feature request? [Open an issue](https://github.com/Rahul-git23/spendguard/issues) — all feedback welcome.
+
 ## License
 
 MIT
